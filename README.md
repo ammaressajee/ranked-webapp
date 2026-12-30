@@ -364,3 +364,4 @@ Use leaderboards cached docs for quick reads.
 Keep matches as top-level collection for queryability; add composite indexes as needed (date, players).
 
 When adding doubles or team sports, extend matches shape to players: [ids...], scores: [..., ...], and adjust ranking algorithm.
+factory fixture pass
